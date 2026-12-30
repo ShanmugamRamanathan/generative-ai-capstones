@@ -7,3 +7,6 @@
 | [Healthcare Assistant](healthcare-assistant) | Patient history, booking and literature search | LangGraph, FAISS, PubMed |
 
 Course data files are not included.
+
+## About
+Built for the Applied Generative AI programme (Simplilearn). Each folder has its own README with architecture, setup and limitations.
