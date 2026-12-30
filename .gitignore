@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.db
+*.csv
+*.xlsx
+*.pdf
+.ipynb_checkpoints/
+eval_results.json

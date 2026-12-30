@@ -1,0 +1,14 @@
+streamlit
+pandas
+matplotlib
+python-dotenv
+langchain<1.0
+langchain-openai<1.0
+langchain-community<0.4
+langchain-text-splitters<1.0
+langgraph<1.0
+faiss-cpu
+pypdf
+openpyxl
+requests
+pydantic
